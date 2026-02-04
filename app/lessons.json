@@ -1,0 +1,164 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "The House Divided",
+      "subtitle": "Setting the Stage (1850-1860)",
+      "status": "stub"
+    },
+    {
+      "id": 2,
+      "title": "The Point of No Return",
+      "subtitle": "Lincoln's Election and Secession (1860-1861)", 
+      "status": "stub"
+    },
+    {
+      "id": 3,
+      "title": "The War Begins",
+      "subtitle": "Fort Sumter to First Bull Run (April-July 1861)",
+      "status": "stub"
+    },
+    {
+      "id": 4,
+      "title": "Finding Generals and Purpose",
+      "subtitle": "Early War Leadership and the Slavery Question (1861-1862)",
+      "status": "stub"
+    },
+    {
+      "id": 5,
+      "title": "The Proclamation",
+      "subtitle": "Emancipation and Turning Points (1862-1863)",
+      "status": "complete",
+      "narrative": {
+        "text": "September 22, 1862: After the Union's bloody but strategic victory at Antietam, Abraham Lincoln issues a preliminary announcement that will change the war forever. On January 1, 1863, he will free all enslaved people in states still in rebellion. The Emancipation Proclamation transforms the Civil War from a conflict about preserving the Union into a war for human freedom. European nations, who had been considering recognizing the Confederacy, now find it impossible to support a slaveholding nation against one fighting for emancipation.\n\nThe proclamation electrifies abolitionists and terrifies the Confederacy. Frederick Douglass, though critical that it doesn't free all enslaved people immediately, calls it \"a sacred effort.\" Confederate leaders denounce it as an invitation to slave rebellion. For enslaved people throughout the South, it represents the jubilee they have prayed for. As word spreads—sometimes through the Underground Railroad networks, sometimes through Union army advances—enslaved people begin fleeing to federal lines in unprecedented numbers. The war now has a moral dimension that will reshape America forever."
+      },
+      "figures": [
+        {
+          "name": "Abraham Lincoln",
+          "role": "Major",
+          "duration": 15,
+          "description": "Announcing and explaining the Emancipation Proclamation",
+          "portrait": "images/portraits/lincoln.jpg",
+          "questions": [
+            "Why did you wait until now to issue the Emancipation Proclamation?",
+            "How do you respond to critics who say it doesn't go far enough?",
+            "What do you hope this will accomplish beyond freeing enslaved people?",
+            "How will this change the nature of the war?",
+            "What would you say to Frederick Douglass about his criticism of the proclamation's limitations?"
+          ]
+        },
+        {
+          "name": "Frederick Douglass",
+          "role": "Major", 
+          "duration": 12,
+          "description": "Reacting to emancipation and recruiting Black soldiers",
+          "portrait": "images/portraits/douglass.jpg",
+          "questions": [
+            "How do you feel about the Emancipation Proclamation?",
+            "Why are you recruiting Black men to fight in the Union army?",
+            "What would you say to enslaved people about what this means for them?",
+            "How should Black Americans respond to this opportunity?",
+            "What advice would you give to Harriet Tubman about how her work might change now?"
+          ]
+        },
+        {
+          "name": "Harriet Tubman",
+          "role": "Supporting",
+          "duration": 8,
+          "description": "Adapting Underground Railroad work to wartime",
+          "portrait": "images/portraits/tubman.jpg", 
+          "questions": [
+            "How has the war changed your work with the Underground Railroad?",
+            "What are you telling people about the Emancipation Proclamation?",
+            "How can you help the Union army?",
+            "What challenges do newly freed people face?",
+            "What would you say to Abraham Lincoln about what freed people need most?"
+          ]
+        },
+        {
+          "name": "Jefferson Davis",
+          "role": "Supporting",
+          "duration": 6,
+          "description": "Confederate response to emancipation",
+          "portrait": "images/portraits/davis.jpg",
+          "questions": [
+            "How do you respond to Lincoln's Emancipation Proclamation?",
+            "What do you think this will mean for the Confederate cause?", 
+            "How might this affect European support for the Confederacy?",
+            "What would you say to enslaved people who might believe they're now free?"
+          ]
+        },
+        {
+          "name": "Sojourner Truth",
+          "role": "Cameo",
+          "duration": 3,
+          "description": "Celebrating the proclamation",
+          "portrait": "images/portraits/truth.jpg",
+          "questions": [
+            "What does this proclamation mean to you personally?",
+            "How can Black women contribute to this new phase of the war?",
+            "What message would you send to Frederick Douglass about this moment?"
+          ]
+        }
+      ],
+      "reflectionPrompts": [
+        {
+          "timing": "after_narrative",
+          "prompt": "The Emancipation Proclamation changed what America was fighting for. How do you think this changes the stakes of the war? What happens when a conflict becomes about fundamental moral questions rather than just political ones?"
+        },
+        {
+          "timing": "after_figures",
+          "prompt": "You've now heard from leaders on both sides of this momentous decision. How do different perspectives shape what the same event means to different people?"
+        }
+      ],
+      "activities": [
+        {
+          "title": "Before and After Analysis",
+          "description": "Create comparison charts showing how the war changed for different groups of people after emancipation, then debate whether Lincoln should have acted sooner."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Gettysburg's Promise", 
+      "subtitle": "The Turning Point Battle and Lincoln's Vision (July 1863)",
+      "status": "stub"
+    },
+    {
+      "id": 7,
+      "title": "Total War",
+      "subtitle": "Grant's Command and Sherman's March (1863-1864)",
+      "status": "stub"
+    },
+    {
+      "id": 8,
+      "title": "The Bitter End",
+      "subtitle": "Surrender at Appomattox (April 1865)",
+      "status": "stub"
+    },
+    {
+      "id": 9,
+      "title": "Freedom Day",
+      "subtitle": "Emancipation Becomes Reality (1865)",
+      "status": "stub"
+    },
+    {
+      "id": 10,
+      "title": "The President's Final Act",
+      "subtitle": "Lincoln's Assassination and Its Impact (April 1865)",
+      "status": "stub"
+    },
+    {
+      "id": 11,
+      "title": "Reconstruction Begins",
+      "subtitle": "The Challenge of Rebuilding (1865-1867)",
+      "status": "stub"
+    },
+    {
+      "id": 12,
+      "title": "The Unfinished Revolution", 
+      "subtitle": "Reconstruction's Promise and Failure (1867-1877)",
+      "status": "stub"
+    }
+  ]
+}

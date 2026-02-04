@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Alive: Civil War Interactive Presentation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <h1>History Alive</h1>
+            <p>Civil War Interactive Experience</p>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Main Interface -->
+    <div id="mainInterface" class="main-interface hidden">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <h1 class="app-title">History Alive: Civil War</h1>
+                <div class="lesson-indicator">
+                    <span id="currentLessonTitle">Select a Lesson</span>
+                    <span id="progressIndicator" class="progress-indicator"></span>
+                </div>
+            </div>
+            <div class="header-right">
+                <button id="fullscreenBtn" class="control-btn">📺 Fullscreen</button>
+                <button id="menuBtn" class="control-btn menu-btn">☰ Menu</button>
+            </div>
+        </header>
+
+        <!-- Sidebar Navigation -->
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>Lessons</h3>
+                <button id="closeSidebar" class="close-btn">&times;</button>
+            </div>
+            <div class="lessons-list" id="lessonsList">
+                <!-- Populated by JavaScript -->
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Welcome Screen -->
+            <div id="welcomeScreen" class="slide welcome-slide">
+                <div class="slide-content">
+                    <h1>Civil War Interactive Experience</h1>
+                    <h2>"A Nation Divided, A People United"</h2>
+                    <p class="subtitle">An interactive journey through America's defining conflict</p>
+                    
+                    <div class="feature-grid">
+                        <div class="feature-item">
+                            <h3>🎭 Meet Historical Figures</h3>
+                            <p>Interact with Abraham Lincoln, Frederick Douglass, Harriet Tubman, and other key figures</p>
+                        </div>
+                        <div class="feature-item">
+                            <h3>📖 Experience the Narrative</h3>
+                            <p>Follow the story through immersive historical narratives</p>
+                        </div>
+                        <div class="feature-item">
+                            <h3>💭 Reflect and Discuss</h3>
+                            <p>Engage with thought-provoking questions about choices and consequences</p>
+                        </div>
+                    </div>
+                    
+                    <button id="startBtn" class="primary-btn">Begin the Journey</button>
+                </div>
+            </div>
+
+            <!-- Lesson Overview Slide -->
+            <div id="lessonOverview" class="slide lesson-overview-slide hidden">
+                <div class="slide-content">
+                    <h1 id="lessonTitle"></h1>
+                    <h2 id="lessonSubtitle"></h2>
+                    
+                    <div class="lesson-preview">
+                        <div class="narrative-preview">
+                            <h3>📜 Historical Setting</h3>
+                            <p id="narrativePreview"></p>
+                        </div>
+                        
+                        <div class="figures-preview">
+                            <h3>👥 Historical Figures You'll Meet</h3>
+                            <div id="figuresGrid" class="figures-grid">
+                                <!-- Populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button id="beginLessonBtn" class="primary-btn">Begin This Lesson</button>
+                </div>
+            </div>
+
+            <!-- Narrative Slide -->
+            <div id="narrativeSlide" class="slide narrative-slide hidden">
+                <div class="slide-content">
+                    <h1 id="narrativeTitle"></h1>
+                    <h2 id="narrativeSubtitle"></h2>
+                    
+                    <div class="narrative-content">
+                        <div class="narrative-text" id="narrativeText">
+                            <!-- Populated by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="slide-controls">
+                        <button id="narrativeNextBtn" class="primary-btn">Meet the Historical Figures →</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Figure Interaction Slide -->
+            <div id="figureSlide" class="slide figure-slide hidden">
+                <div class="slide-content">
+                    <div class="figure-header">
+                        <div class="figure-info">
+                            <h1 id="figureName"></h1>
+                            <p id="figureDescription"></p>
+                            <span id="figureRole" class="figure-role"></span>
+                        </div>
+                        <div class="figure-portrait">
+                            <img id="figureImage" alt="Historical figure portrait">
+                            <div id="talkingHeadArea" class="talking-head-area">
+                                <div class="ai-placeholder">AI Avatar Will Appear Here</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="interaction-area">
+                        <div class="questions-section">
+                            <h3>Ask Questions:</h3>
+                            <div id="questionsList" class="questions-list">
+                                <!-- Populated by JavaScript -->
+                            </div>
+                            <div class="custom-question">
+                                <input type="text" id="customQuestion" placeholder="Or ask your own question...">
+                                <button id="askCustomBtn" class="secondary-btn">Ask</button>
+                            </div>
+                        </div>
+
+                        <div class="response-area">
+                            <h3>Historical Figure's Response:</h3>
+                            <div id="figureResponse" class="response-content">
+                                <p class="placeholder-text">Click "Summon" to begin the conversation, then select a question to ask.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="figure-controls">
+                        <button id="summonBtn" class="summon-btn">👋 Summon <span id="summonName"></span></button>
+                        <button id="nextFigureBtn" class="primary-btn hidden">Next Figure →</button>
+                        <button id="reflectionBtn" class="primary-btn hidden">Continue to Reflection →</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reflection Slide -->
+            <div id="reflectionSlide" class="slide reflection-slide hidden">
+                <div class="slide-content">
+                    <h1>Time for Reflection</h1>
+                    
+                    <div class="reflection-content">
+                        <div class="reflection-prompt">
+                            <h3>💭 Consider This:</h3>
+                            <p id="reflectionText"></p>
+                        </div>
+                        
+                        <div class="reflection-input">
+                            <textarea id="reflectionAnswer" placeholder="Share your thoughts with the class..."></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="slide-controls">
+                        <button id="discussBtn" class="secondary-btn">Discuss as Class</button>
+                        <button id="nextLessonBtn" class="primary-btn">Next Lesson →</button>
+                        <button id="endLessonBtn" class="primary-btn hidden">End Lesson</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Slide Navigation Controls -->
+        <div class="slide-nav">
+            <button id="prevSlideBtn" class="nav-btn" disabled>← Previous</button>
+            <div class="slide-progress">
+                <span id="slidePosition">1</span> of <span id="totalSlides">5</span>
+            </div>
+            <button id="nextSlideBtn" class="nav-btn">Next →</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
